@@ -41,8 +41,8 @@ an unknown key simply says so."
 **Visual:** end card.
 **Narration:** "There is also a command-line version for terminals and CI —
 subnet, validators, network, coldkey, all with JSON output. TAO Lens is
-open source, built for the Bittensor Global Hackathon, Track 2, Developer
-Tools and Infrastructure."
+open source — live subnet health, validator APY, and coldkey analysis,
+free, with no API key and no account."
 
 ## Numbers used (all live, 2026-12-10)
 - TAO $149.95; total staked 7,516,627 TAO; 25.1% staked in subnets;

@@ -1,8 +1,5 @@
 # TAO Lens — Bittensor Subnet Health & Validator Analyser
 
-**2026 Bittensor Global Hackathon, Track 2: Developer Tools & Infrastructure**
-(HackQuest — deadline 12 Jan 2027, 11:59 PM UTC+8)
-
 A developer tool for Bittensor that answers, with live data, the questions
 every subnet builder and delegator asks first: *is this subnet healthy,
 who runs it, and is my stake safe?*
@@ -96,18 +93,7 @@ Real screenshots of the live app (Playwright, headless Chromium,
 `DEMO_SCRIPT.md`. The video states it is assembled from screenshots, not
 a continuous screen recording.
 
-## Hackathon
+## About
 
-- **Hackathon:** 2026 Bittensor Global Hackathon (Federation, on HackQuest)
-- **Track:** 2 — Developer Tools & Infrastructure
-- **Prizes (track):** 1st $1,500, 2nd $1,000, 5× $100 community prizes
-  (community prizes by platform voting). Total pool $17,000.
-- **Deadline:** 12 Jan 2027, 11:59 PM UTC+8 (15:59 UTC)
-- **Submission needs:** project overview, open-source GitHub repo,
-  working prototype, demo video, short pitch. No testnet deployment is
-  required for Track 2 (NetUID is a Track 1 requirement).
-- **Payout:** on-chain USDC within 30 days of winner announcement,
-  subject to KYC/sanctions verification.
-
-Built by MD Faysal Howlader (GitHub: ajfaysal, X: @0xFaysalAI) for the
-2026 Bittensor Global Hackathon. No win is guaranteed.
+Built by MD Faysal Howlader (GitHub: ajfaysal, X: @0xFaysalAI).
+Open source — contributions and bug reports welcome.

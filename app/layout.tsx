@@ -24,7 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 </div>
               </div>
               <span className="hidden rounded-full border border-ink-600 bg-ink-800 px-3 py-1 text-xs font-medium text-slate-300 sm:inline-block">
-                Bittensor Global Hackathon 2026 · Track 2: Dev Tools
+                Live data · No API key · No account
               </span>
             </div>
           </header>
