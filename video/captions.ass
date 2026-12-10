@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,34,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2,0,2,80,80,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:09.00,Default,,0,0,0,,TAO Lens — a developer tool for Bittensor. Before you build\Non a subnet, delegate to a validator, or trust a stake,
+Dialogue: 0,0:00:09.00,0:00:18.36,Default,,0,0,0,,you want to know one thing: is this subnet actually healthy?\NTAO Lens answers that with live data — no API key, no account.
+Dialogue: 0,0:00:18.71,0:00:28.00,Default,,0,0,0,,The explorer lists all 137 live subnets — alpha price in TAO\Nand dollars, 24-hour and 7-day change, market cap, emission share.
+Dialogue: 0,0:00:28.00,0:00:37.75,Default,,0,0,0,,A health score for each. Chutes tops the health ranking\Nat 81 out of 100. Search any subnet by name or netuid.
+Dialogue: 0,0:00:38.10,0:00:48.00,Default,,0,0,0,,Pick a subnet and TAO Lens scores it on five pillars —\Ndecentralisation, liquidity, activity, emission, price stability.
+Dialogue: 0,0:00:48.00,0:00:57.00,Default,,0,0,0,,Apex, subnet 1, scores 51 out of 100 — Watch. Only 3 of its\N256 neurons are active miners, and one neuron holds 76% of stake.
+Dialogue: 0,0:00:57.00,0:01:07.18,Default,,0,0,0,,The metagraph checklist flags 230 stale neurons\Nfor the developer to investigate.
+Dialogue: 0,0:01:07.53,0:01:17.00,Default,,0,0,0,,Validators are ranked by real 7-day APY — tao.bot leads\Nat about 6.1 percent, with zero take.
+Dialogue: 0,0:01:17.00,0:01:26.00,Default,,0,0,0,,Any coldkey can be checked read-only: this one holds 19.9 TAO,\Nworth about 3,000 dollars, ranked 19,745th of 180,890 accounts.
+Dialogue: 0,0:01:26.00,0:01:33.29,Default,,0,0,0,,Nothing is signed, nothing is invented —\Nan unknown key simply says so.
+Dialogue: 0,0:01:33.64,0:01:42.00,Default,,0,0,0,,There is also a command-line version for terminals and CI —\Nsubnet, validators, network, coldkey, all with JSON output.
+Dialogue: 0,0:01:42.00,0:01:50.08,Default,,0,0,0,,TAO Lens is open source, built for the Bittensor\NGlobal Hackathon, Track 2, Developer Tools and Infrastructure.
