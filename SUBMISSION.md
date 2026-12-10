@@ -23,7 +23,7 @@ country exclusion list names it. Solo entry (team size 1–5) is allowed.
 | Demo video | Done — `demo-video.mp4`, 110.08 s, 1920×1080, H.264+AAC, 17 MB, Helio male voice, assembled from real screenshots (stated on screen). Ready for X upload. |
 | README / DEMO_SCRIPT / TEST_RESULTS | Done — README front page is clean, no hackathon/deadline/prize wording |
 | CLI (`npm run cli`) | Done, tested |
-| GitHub repo | **Live** — https://github.com/ajfaysal/tao-lens, public, head `e468f3d`, 3 commits, created 2026-12-10 |
+| GitHub repo | **Live** — https://github.com/ajfaysal/tao-lens, public, head `5d33cfe`, 4 commits, created 2026-12-10 |
 | Short pitch (go-to-market) | Done — see below |
 | HackQuest submission | **NOT submitted — owner step.** Needs the owner's HackQuest account/browser. |
 
