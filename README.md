@@ -88,12 +88,12 @@ Real screenshots of the live app (Playwright, headless Chromium,
 
 ## Demo video
 
-`demo-video.mp4` (~80 s, 1920×1080, H.264 + AAC) + `narration.mp3`
+`demo-video.mp4` (110 s, 1920×1080, H.264 + AAC) + `narration.mp3`
 (Helio male voice). Assembled from the real screenshots above — see
 `DEMO_SCRIPT.md`. The video states it is assembled from screenshots, not
 a continuous screen recording.
 
 ## About
 
-Built by MD Faysal Howlader (GitHub: ajfaysal, X: @0xFaysalAI).
+Built by DevFaysal (GitHub: ajfaysal, X: @0xFaysalAI).
 Open source — contributions and bug reports welcome.

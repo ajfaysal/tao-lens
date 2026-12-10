@@ -4,7 +4,7 @@
 app (Playwright, headless Chromium, 1920×1080, 2026-12-10). It is NOT a
 continuous screen recording; each shot is a real screenshot, stated on
 screen in the narration. Voice: Helio, natural male voice.
-Target length ~80 s.
+Final video length: 110 s.
 
 ## Shot 1 — Title card (0:00–0:13)
 **Visual:** title card.
